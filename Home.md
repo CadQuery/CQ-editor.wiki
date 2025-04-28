@@ -1,4 +1,4 @@
-### Welcome to the documentation for CQ-editor.
+**Welcome to the documentation for CQ-editor.**
 
 CadQuery GUI editor based on PyQT supports Linux, Windows and Mac.
 
