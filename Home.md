@@ -6,7 +6,7 @@ CadQuery GUI editor based on PyQT supports Linux, Windows and Mac.
 
 * [Installation](https://github.com/CadQuery/CQ-editor/wiki/Installation)
 * [Usage](https://github.com/CadQuery/CQ-editor/wiki/Usage)
-* [Configuration]()
+* [Configuration](https://github.com/CadQuery/CQ-editor/wiki/Configuration)
 
 ## Screenshots
 
