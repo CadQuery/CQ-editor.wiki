@@ -1,6 +1,6 @@
 ## Contents
 
-* [Installation (conda/mamba)]()
+* [Installation (conda/mamba)](#installation-condamamba)
 * [Installation (pip)]()
 * [Installation (Pre-Built Packages)]()
 
