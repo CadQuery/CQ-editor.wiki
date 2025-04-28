@@ -1,15 +1,15 @@
 ## Contents
 
-* [Running]()
-* [Showing Objects]()
-* [Rotate, Pan and Zoom the 3D View]()
-* [Debugging Objects]()
-* [Console Logging]()
-* [Using an External Code Editor]()
-* [Exporting an Object]()
-* [Displaying All Wires for Debugging]()
-* [Highlighting a Specific Face]()
-* [Naming an Object]()
+* [Running](#running)
+* [Showing Objects](#showing-objects)
+* [Rotate, Pan and Zoom the 3D View](#rotate-pan-and-zoom-the-3d-view)
+* [Debugging Objects](#debugging-objects)
+* [Console Logging](#console-logging)
+* [Using an External Code Editor](#using-an-external-code-editor)
+* [Exporting an Object](#exporting-an-object)
+* [Displaying All Wires for Debugging](#displaying-all-wires-for-debugging)
+* [Highlighting a Specific Face](#highlighting-a-specific-face)
+* [Naming an Object](#naming-an-object)
 
 ## Running
 
@@ -21,9 +21,10 @@ If you are running a Linux distribution which uses Wayland, you may get an error
 ```bash
 CQ-editor --platform xcb
 ```
+If you are using a pre-built package, the `run.sh` (Linux/MacOS) or `run.bat` (Windows) script is the way to start the application.
 ## Showing Objects
 
-By default, CQ-editor will display a 3D representation of all `Workplane` objects in a script with a default color and alpha (transparency). To have more control over what is shown, and what the color and alpha settings are, the `show_object` method can be used. `show_object` tells CQ-editor to explicity display an object, and accepts the `options` parameter. The `options` parameter is a dictionary of rendering options named `alpha` and `color`. `alpha` is scaled between 0.0 and 1.0, with 0.0 being completely opaque and 1.0 being completely transparent. The color is set using R (red), G (green) and B (blue) values, and each one is scaled from 0 to 255. Either option or both can be omitted. The `name` parameter can assign a custom name which will appear in the objects pane of CQ-editor.
+By default, CQ-editor will display a 3D representation of all `Workplane` objects in a script with a default color and alpha (transparency). To have more control over what is shown, and what the color and alpha settings are, the `show_object` method can be used. `show_object` tells CQ-editor to explicity display an object, and accepts the `options` parameter. The `options` parameter is a dictionary of rendering options named `alpha` and `color`. `alpha` is scaled between 0.0 and 1.0, with 0.0 being completely transparent and 1.0 being completely opaque. The color is set using R (red), G (green) and B (blue) values, and each one is scaled from 0 to 255. Either option or both can be omitted. The `name` parameter can assign a custom name which will appear in the objects pane of CQ-editor.
 
 ```python
 show_object(result, name="somename", options={"alpha":0.5, "color": (64, 164, 223)})
@@ -64,7 +65,7 @@ Objects displayed with `debug()` are colored in red and have their alpha set so 
 
 ## Console Logging
 
-Python's standard `print()` function will output to the _Log viewer_ panel and any command line that CQ-editor was started from. `log()` will output the provided text to the _Log viewer_ panel, along with a timestamp. This provides another way to debug CadQuery scripts.
+Python's standard `print()` function will output to the _Log viewer_ panel and any command line that CQ-editor was started from. `log()` will output the provided text to the _Log viewer_ panel along with a timestamp. This provides another way to debug CadQuery scripts.
 
 ## Using an External Code Editor
 
