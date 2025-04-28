@@ -2,8 +2,8 @@ This page does not include every configuration option available in CQ-editor. Yo
 
 ## Contents
 
-* [Using an External Editor]()
-* [Dark Theme]()
+* [Using an External Editor](#using-an-external-editor)
+* [Dark Theme](#dark-theme)
 
 ## Using an External Editor
 
