@@ -10,6 +10,7 @@
 * [Displaying All Wires for Debugging](#displaying-all-wires-for-debugging)
 * [Highlighting a Specific Face](#highlighting-a-specific-face)
 * [Naming an Object](#naming-an-object)
+* [Code Auto-completion (Experimental)](#code-auto-completion-experimental)
 
 ## Running
 
@@ -123,3 +124,18 @@ result = cq.Workplane().box(10, 10, 10)
 
 show_object(result, name='box')
 ```
+
+## Code Auto-completion (Experimental)
+
+**Please Note:** Jedi is an existing dependency of CQ-editor and so it was used for code completion. Jedi struggles somewhat with the longer call chains that are common with CadQuery's fluent API. If code completion stops giving correct completions, you have likely gone beyond the depth of the chain that Jedi can understand.
+
+The menu item for auto-complete is `Edit->Auto-Complete` and the hotkey combo is `Alt+/`.
+
+After making sure the code editor has focus and placing the cursor after a period (`.`) character, pressing `Alt+/` should show completion options like method names. For example, pressing `Alt+/` after the period in the following...
+```python
+import cadquery as cq
+thing = cq.
+```
+...should give you options like `Assembly` and `Workplane`. You can click with the mouse or use the arrow keys along with the `Enter` key to select an option, the completion will be inserted into the editor.
+
+By placing the cursor after an opening parenthesis (`(`) of a method and pressing `Alt+/`, the code completion list will fill with possible function signatures. The mouse cursor or the arrow keys can be used to select the desired option.
