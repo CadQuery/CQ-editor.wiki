@@ -28,8 +28,8 @@ If you are using a pre-built package, the `run.sh` (Linux/MacOS) or `run.bat` (W
 By default, CQ-editor will implicitly display a 3D representation of all `Workplane` objects in a script with a default color and alpha (transparency). To have more control over what is shown, and what the color and alpha settings are, the `show_object` method can be used. `show_object` tells CQ-editor to explicitly display an object, and accepts the `options` parameter. The `options` parameter is a dictionary of rendering options named `alpha`, `color` and `edgecolor`. Any, or all, of these options may be omitted.
 
 * `alpha` is scaled between 0.0 and 1.0, with 0.0 being completely transparent and 1.0 being completely opaque. `alpha` does not apply to the edge color.
-* `color` is set using R (red), G (green) and B (blue) values in a tuple, and each value is scaled from 0 to 255. It is also possible to use a color name such as `"red"`.
-* `edgecolor` is set using R (red), G (green) and B (blue) values in a tuple, and each value is scaled from 0 to 255. It is also possible to use a color name such as `"red"`. `alpha` does not apply to the edge color.
+* `color` is set using R (red), G (green) and B (blue) values in a tuple, and each value is scaled from 0 to 255, or 0.0 to 1.0. If you use the 0-1 scale, all three values must be defined as floats (no integers). It is also possible to use a color name such as `"red"`.
+* `edgecolor` is set using R (red), G (green) and B (blue) values in a tuple, and each value is scaled from 0 to 255, or 0.0 to 1.0. If you use the 0-1 scale, all three values must be defined as floats (no integers). It is also possible to use a color name such as `"red"`. `alpha` does not apply to the edge color.
 
 In addition to the color and alpha in the `options` parameter, the `name` parameter of `show_object` can assign a custom name to the CadQuery object which will appear in the objects pane of CQ-editor.
 
