@@ -133,6 +133,10 @@ result = cq.Workplane().box(10, 10, 10)
 show_object(result, name='box')
 ```
 
+## Uploading Models to Online Services
+
+It is possible to upload CadQuery models to online services (like PCBWay) directly from the CQ-editor user interface. To do so, click `Tools->Upload Model...` in the menu bar. That will open the `Upload Model` dialog.
+
 ## Code Auto-completion (Experimental)
 
 **Please Note:** Jedi is an existing dependency of CQ-editor and so it was used for code completion. Jedi struggles somewhat with the longer call chains that are common with CadQuery's fluent API. If code completion stops giving correct completions, you have likely gone beyond the depth of the chain that Jedi can understand.
