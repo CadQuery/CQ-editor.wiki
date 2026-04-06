@@ -10,6 +10,7 @@
 * [Displaying All Wires for Debugging](#displaying-all-wires-for-debugging)
 * [Highlighting a Specific Face](#highlighting-a-specific-face)
 * [Naming an Object](#naming-an-object)
+* [Uploading Models to Online Services](#uploading-models-to-online-services)
 * [Code Auto-completion (Experimental)](#code-auto-completion-experimental)
 
 ## Running
@@ -135,7 +136,13 @@ show_object(result, name='box')
 
 ## Uploading Models to Online Services
 
-It is possible to upload CadQuery models to online services (like PCBWay) directly from the CQ-editor user interface. To do so, click `Tools->Upload Model...` in the menu bar. That will open the `Upload Model` dialog.
+It is possible to upload CadQuery models to online services (like PCBWay) directly from the CQ-editor user interface. To do so, select a model in the object tree and click `Tools->Upload Model...` in the menu bar. That will open the `Upload Model` dialog.
+
+<img width="496" height="429" alt="upload_model_dialog" src="https://github.com/user-attachments/assets/194b7aec-c767-446a-beb0-67bd83b6df7d" />
+
+A `Presets` button will fill in the `URL` field and set the `File type` drop down. It is also possible to enter a url manually, and set the file type for the service being uploaded to.
+
+Once those fields are filled in correctly, clicking the `Upload` button will upload the model. Any response from the server will be shown in the response field.
 
 ## Code Auto-completion (Experimental)
 
