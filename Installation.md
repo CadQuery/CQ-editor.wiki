@@ -4,6 +4,16 @@
 * [Installation (pip)](#installation-pip)
 * [Installation (Pre-Built Packages)](#installation-pre-built-packages)
 
+## Installation (pre-built packages)
+
+The fastest way to get started with CQ-editor is to download a pre-built package from the latest release. Below are links for each of the supported platforms. MacOS support is experimental, and has not been tested.
+
+* [Linux](https://github.com/CadQuery/CQ-editor/releases/download/0.7.0/CQ-editor-linux-x86_64.zip)
+* [Windows](https://github.com/CadQuery/CQ-editor/releases/download/0.7.0/CQ-editor-windows-x86_64.exe.zip)
+* [MacOS](https://github.com/CadQuery/CQ-editor/releases/download/0.7.0/CQ-editor-macos-arm64.zip)
+
+Extract the archive and double-click the binary to start CQ-editor. It can take several seconds for the application to start, especially on the first run.
+
 ## Installation (conda/mamba)
 
 Use conda or mamba to install:
@@ -42,7 +52,7 @@ A newer installation option (starting with 0.3.0) is to install via pip. Being a
 pip install CQ-editor
 ```
 
-## Installation (Pre-Built Packages)
+## Installation (Conda Constructor)
 
 ### Development Packages
 
